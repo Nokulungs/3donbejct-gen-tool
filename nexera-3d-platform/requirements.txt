@@ -1,0 +1,9 @@
+flask
+anthropic
+openai          # for Whisper (audio) + optional GPT-4V
+requests
+trimesh         # 3D mesh processing
+numpy
+Pillow
+python-dotenv
+pygltflib       # GLB manipulation
